@@ -1,6 +1,6 @@
 # Pharma Commercial Analytics Dashboard
 
-**[Live Demo](https://nicholasjh-work.github.io/pharma_dashboard/)**
+**[Live Demo](https://nicholashidalgo.github.io/pharma_dashboard/)**
 
 Simulates a commercial analytics workflow for specialty pharmaceutical products used in wound care, burn care, hyperbaric, and infusion therapy. Uses synthetic data to model prescription fills, new patient starts, prior authorization outcomes, channel mix (specialty vs. retail pharmacies), and demand shipments.
 
